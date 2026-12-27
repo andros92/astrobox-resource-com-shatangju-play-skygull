@@ -1,0 +1,43 @@
+{
+  "item": {
+    "id": "com.shatangju.play.skygull",
+    "restype": "quick_app",
+    "name": "太空海鸥",
+    "description": "一只海鸥从家中出发，在岩洞和太空遗迹之间穿行。上半区按住走动，横移改变方向，下半区拍翼。落脚前留出距离，下一次振翅才能避开危险。\n\n游戏免费。首次游玩请从外部链接下载同名工具 1.1.4，先转存再下载。安卓用同步器 APK，苹果或电脑用 AstroBox 插件 ABP，二选一。作者可能获得网盘佣金，用于维护游戏。\n\n手环停在二维码页，保持亮屏。安卓让小米运动健康后台连接，打开同名同步器。苹果或电脑用 AstroBox 单独连接并导入插件。授权后点「解锁游戏」，成功后自动进入主菜单，之后可离线玩。预览取自手环模拟器。",
+    "preview": [
+      "media/1.png",
+      "media/2.png",
+      "media/3.png",
+      "media/4.png",
+      "media/5.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "17609",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "太空海鸥 同步器及插件下载（先转存）",
+      "url": "https://pan.quark.cn/s/53afa2e78733",
+      "icon": "download"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.1.4",
+      "file_name": "downloads/太空海鸥-Pro-1.1.4.rpk",
+      "versionCode": 114
+    },
+    "xmb9p": {
+      "version": "1.1.4",
+      "file_name": "downloads/太空海鸥-Pro-1.1.4.rpk",
+      "versionCode": 114
+    }
+  },
+  "ext": {}
+}
